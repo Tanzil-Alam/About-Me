@@ -24,7 +24,7 @@ For extending it with more divs and sections without losing my own style, was ha
 6, kept everything in one simple html file without bloated frameworks
 
 # Demo
-for watching the demo, go to - https://tanzil-alam.github.io/About Me/
+for watching the demo, go to - https://tanzil-alam.github.io/About-Me/
 
 # Here is some Images.
 
