@@ -3,7 +3,8 @@ I have built a simple personal webpage that runs in a browser. It has sections f
 
 # Ai Use
 There is a little bit AI use for writing and organizing text, but its not much. I just used for structuring my ideas, no heavy over-engineered code.
-
+# Setup
+Hi, Wanna update it with your name? Its free. Just download the zip, Extract it all. Then Just Open it in your editor, Maybe VS-Code? Or anything you use to code in Html. Open The folder, and do whatever you want. You can type about yourself, add more features and so on....
 # My Idea
 I tried to make a clean personal page in my own coding style. I wanted to keep it centered and simple, with soft blue colors and stacked divs. So people can see what I build and it will be so easy.
 
